@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="31.263" height="31.262" viewBox="0 0 31.263 31.262">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.454" y2="1.546" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#7ec957"/>
+      <stop offset="1" stop-color="#279239"/>
+    </linearGradient>
+  </defs>
+  <g id="ePark_Logo" transform="translate(-192.401 -194.257)">
+    <g id="Rectangle_7" data-name="Rectangle 7" transform="translate(208.033 194.257) rotate(45)" stroke="#fff" stroke-width="2" fill="url(#linear-gradient)">
+      <rect width="22.106" height="22.106" rx="6" stroke="none"/>
+      <rect x="1" y="1" width="20.106" height="20.106" rx="5" fill="none"/>
+    </g>
+    <text id="e" transform="translate(203.274 214.109)" fill="#fff" font-size="17" font-family="SegoeUI-Semibold, Segoe UI" font-weight="600"><tspan x="0" y="0">e</tspan></text>
+  </g>
+</svg>
